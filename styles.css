@@ -1,0 +1,18 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 30px;
+    color: brown;
+    background-color: blanchedalmond;
+}
+
+nav a {
+    margin-right: 25px;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 8px;
+}
+
+button {
+    margin-left: 15px;
+    padding: 10px 20px;
+}
